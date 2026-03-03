@@ -26,7 +26,7 @@ public class OOPSBanner
         "**        "
         };
     }
-    public static String getSPattern()
+    public static String[] getSPattern()
     {
         return new String[]
         {
